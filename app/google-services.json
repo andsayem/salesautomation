@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:1060783711071:android:6c03a2f675104446c84cea",
         "android_client_info": {
-          "package_name": "com.ssgbd.salesautomation"
+          "package_name": "com.ssgbd.salesautomation.old"
         }
       },
       "oauth_client": [

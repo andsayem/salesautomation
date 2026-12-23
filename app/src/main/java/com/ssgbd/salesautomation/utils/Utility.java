@@ -31,14 +31,14 @@ public class Utility {
     public static ArrayList<RouteDTO> routeDTOS = new ArrayList<>();
 
     // live db path
-    public static String DB_PATH = "/data/data/com.ssgbd.salesautomation/databases/";
+    public static String DB_PATH = "/data/data/com.ssgbd.salesautomation.old/databases/";
     //test db path
 //    public static String DB_PATH = "/data/data/com.ssgbd.salesautomation_test/databases/";
 //  public static String DB_PATH =Utility.DB_PATH;
     public static int TAB_ITEM_NUMBER = 0;
     public static String ROUTE_ID = "";
     public static String ROUTE_NAME = "";
-    public static String package_ = "com.ssgbd.salesautomation";
+    public static String package_ = "com.ssgbd.salesautomation.old";
 //  public static String package_ = "com.ssgbd.salesautomation_test";
     public static Bitmap bitmap;
  // visit non visit

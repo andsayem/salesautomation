@@ -375,6 +375,7 @@ public class DrawerMain extends AppCompatActivity implements FragmentDrawer.Frag
         queue.add(postRequest);
     }
     public void appUpdateAlert(final Context context) {
+        if (true) return; // local .old build: update alert disabled
         AlertDialog.Builder alertBulder = new AlertDialog.Builder(context);
         alertBulder.setIcon(context.getResources().getDrawable(R.mipmap.ssg_logo)).setTitle("আপনার অ্যাপ আপডেট করুন। নতুন ভার্শন - ১.১০.৩");
         alertBulder.setCancelable(false);

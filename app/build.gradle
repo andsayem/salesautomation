@@ -9,7 +9,7 @@ android {
    // compileSdkVersion 34
         defaultConfig {
         compileSdk 35
-        applicationId "com.ssgbd.salesautomation"
+        applicationId "com.ssgbd.salesautomation.old"
         minSdkVersion 19
         targetSdkVersion 36
         versionCode 106
